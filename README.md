@@ -118,3 +118,15 @@ Pay attention to the data and model weight paths:
 
 --model_path .../model.safetensors
 ```
+## **Citation**
+
+If this work is useful in your research, please cite:
+
+```bibtex
+@inproceedings{Chen2026V2VFusion,
+  title={V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion},
+  author={Chen, Jiajun and Xu, Han and Huang, Yunfei and Zhang, Zhuoya and Liu, Guangcan and Ma, Jiayi},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026}
+}
+```
